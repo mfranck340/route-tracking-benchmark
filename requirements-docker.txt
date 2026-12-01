@@ -1,0 +1,10 @@
+# Build/runtime support for the pinned acados interface.
+carla==0.9.16
+cython>=3,<4
+matplotlib>=3.8,<4
+jinja2>=3.1,<4
+future>=1,<2
+deprecated>=1.2,<2
+setuptools>=70,<82
+setuptools-scm>=8,<9
+wheel>=0.43,<1

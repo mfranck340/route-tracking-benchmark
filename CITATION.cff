@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying ITSC 2026 paper when using this research code."
+type: software
+title: "From Model-Based to Data-Driven: a Fair Benchmark of LQR, MPC, Adaptive MPC, and DeePC for Route Tracking Control"
+authors:
+  - family-names: Fierro
+    given-names: Franck
+  - family-names: Gutiérrez-Moreno
+    given-names: Rodrigo
+  - family-names: López-Guillén
+    given-names: Elena
+  - family-names: Barea
+    given-names: Rafael
+  - family-names: Ocaña
+    given-names: Manuel
+  - family-names: Bergasa
+    given-names: Luis M.
+preferred-citation:
+  type: conference-paper
+  title: "From Model-Based to Data-Driven: a Fair Benchmark of LQR, MPC, Adaptive MPC, and DeePC for Route Tracking Control"
+  authors:
+    - family-names: Fierro
+      given-names: Franck
+    - family-names: Gutiérrez-Moreno
+      given-names: Rodrigo
+    - family-names: López-Guillén
+      given-names: Elena
+    - family-names: Barea
+      given-names: Rafael
+    - family-names: Ocaña
+      given-names: Manuel
+    - family-names: Bergasa
+      given-names: Luis M.
+  collection-title: "2026 IEEE International Conference on Intelligent Transportation Systems (ITSC)"
+  year: 2026
+  notes: "Accepted; proceedings details and DOI pending."

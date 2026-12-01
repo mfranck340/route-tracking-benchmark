@@ -1,0 +1,34 @@
+{
+  "source": "CARLA sensor.camera.rgb",
+  "carla_client_version": "0.9.16",
+  "town": "Town03",
+  "route_id": 16,
+  "controller": "LQR",
+  "car_model": "vehicle.tesla.model3",
+  "controller_steps": 500,
+  "camera_transform": {
+    "x_m": -7,
+    "z_m": 3.2,
+    "pitch_deg": -16
+  },
+  "weather": "ClearNoon (fog disabled)",
+  "purpose": "README camera demonstration; separate from archived benchmark experiments",
+  "source_resolution": [
+    960,
+    540
+  ],
+  "source_fps": 20,
+  "source_frame_count": 501,
+  "gif_resolution": [
+    720,
+    405
+  ],
+  "gif_fps": 10,
+  "gif_frames": 80,
+  "gif_duration_s": 8,
+  "clip_offset_s": 12,
+  "playback_rate": 1.0,
+  "gif_bytes": 9154017,
+  "gif_sha256": "357e01384039c16f7a6e5e2745146cff173e4f9be200bb10f2e0231b9a301858",
+  "encoding": "FFmpeg palette quantization (128 colors) and Gifsicle -O3 --lossy=60; no motion interpolation"
+}

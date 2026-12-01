@@ -1,0 +1,36 @@
+Release validation environment — 2026-12-01
+Not the unrecorded original paper environment.
+
+Docker image: control-ddmpc:itsc2026 (also tagged control-ddmpc:latest)
+Image ID: sha256:5240c000e70255d032e05293649f069cacb1a5c893a982c2f2a30cecc521fdae
+Image size: 2141383714 bytes
+OS: Ubuntu 22.04 / Linux x86_64
+Python: 3.10.12
+acados source: v0.6.1 / de42a54bf31d95bcea907ebc280b6ec678c7bd36
+acados_template package metadata is upstream-labelled 0.5.1.
+
+numpy==2.2.6
+scipy==1.15.3
+casadi==3.8.1
+osqp==1.1.3
+pandas==2.3.3
+networkx==3.4.2
+carla==0.9.16
+acados_template==0.5.1
+Cython==3.3.2
+matplotlib==3.10.9
+Pillow==12.3.0
+
+CARLA 0.9.16 server: -nullrhi -nosound; four full route-16 runs completed.
+Runtime GPU-rendered map switch to Town03 failed; booting Town03 as the initial map succeeded.
+RGB camera recording validated: LQR, 500 controller steps, 501 contiguous frames, 960x540 at 20 fps.
+Main README GIF: 8 seconds, 720x405, 10 fps; normal simulation speed.
+See docs/RECORDING.md and docs/VALIDATION.md for the startup-map workaround.
+MATLAB: R2025b Update 3; 28 figures and four summary rows generated.
+README media generation: Python 3.13.1, Matplotlib 3.11.2, Pillow 12.3.0.
+All source research CSV/JSON/NPY inputs are unchanged.
+
+Current reviewed workflow: rebuilt without cached RUN steps; all 13 runtime stages passed as the host UID/GID.
+Full-route logged steps: 20431.
+New-data collection and CSV/LaTeX metric extraction passed in the same workflow.
+Receipt: docs/validation/workflow-report.json
